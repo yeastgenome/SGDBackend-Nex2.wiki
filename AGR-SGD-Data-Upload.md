@@ -1,6 +1,6 @@
 ## How to upload SGD-Data to AGR
 
-After the data is validated and consensus is reached that the data is ready for release. AGR uses the following steps to get the data to AGR-AWS. 
+After the data is validated and consensus is reached that the data is ready for release. AGR uses the following steps to get the data to AGR-AWS. Reference page[here](https://github.com/alliance-genome/agr_schemas/wiki/Uploading-MOD-data-to-S3) 
 
 1. Setup AWS CLI environment on your machine.
    * [Installation](https://docs.aws.amazon.com/cli/latest/userguide/installing.html)
