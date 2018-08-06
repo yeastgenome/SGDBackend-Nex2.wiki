@@ -6,8 +6,8 @@
 4. If tests come out as desired, then go ahead and release to prod
 5. Run health checks to make sure load balancer is responding well
 6. Tag the release like below and push tag:  
-    `git tag -a v18.8.0 -m "Go term finder, bug fixes, other minor changes"` . \ 
-    `git push origin --tags` . \
+    `git tag -a v18.8.0 -m "Go term finder, bug fixes, other minor changes"` .<br /> 
+    `git push origin --tags` . <br /> 
 8. Make sure everything is running and that's it
 
 ## Hot fixes
