@@ -1,4 +1,4 @@
-#Steps
+# Steps
 
 1. Make sure to review pull requests and merge them into single request, release version e.g 18.8.0
 2. Merge the pull request to master
